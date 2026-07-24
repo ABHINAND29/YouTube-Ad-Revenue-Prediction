@@ -26,6 +26,15 @@ This project builds a **Machine Learning Regression model** to estimate YouTube 
 * Category
 * Device Type
 * Country
+* 'year'
+* 'month'
+* 'day'
+* 'engagement_rate'
+* 'likes_per_view'
+* 'comments_per_view'
+* 'watch_time_per_view'
+* 'views_per_subscriber'
+* 'watch_time_per_minute
 
 ---
 
@@ -34,7 +43,7 @@ This project builds a **Machine Learning Regression model** to estimate YouTube 
 * Handled missing values
 * Removed irrelevant columns
 * Feature engineering (engagement rate)
-* One-hot encoding for categorical variables
+* Label encoding for categorical variables
 * Data normalization and cleaning
 
 ---
@@ -109,7 +118,7 @@ pip install -r requirements.txt
 ### 3. Run the Streamlit app
 
 ```bash
-streamlit run app.py
+streamlit run new2.py
 ```
 
 ---
