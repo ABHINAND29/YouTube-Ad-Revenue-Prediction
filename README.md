@@ -117,16 +117,18 @@ streamlit run app.py
 ## 📁 Project Structure
 
 ```
-├── app.py
+├── new2.py
 ├── model/
 │   ├── ad_revenue_model.pkl
-│   └── model_columns.pkl
+│   └── model_columns(1).pkl
 ├── data/
 │   └── youtube_ad_revenue_dataset.csv
 ├── notebooks/
-│   └── model_training.ipynb
+│   └── content_moniterizing.ipynb
 ├── $PROFILE.txt
 └── README.md
+└── encoders.pkl
+└── scaler.pkl
 ```
 
 ---
